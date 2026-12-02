@@ -38,9 +38,9 @@ class CardsScreen extends StatelessWidget {
           Card(
             margin: EdgeInsets.all(20),
             child: ListTile(
-              leading: Icon(Icons.person),
-              title: Text('Sistemas Inteligentes'),
-              subtitle: Text('Estudiante Universitario'),
+              leading: Icon(Icons.person), // Permite agregar iconos en una card
+              title: Text('Sistemas Inteligentes'), // El titulo de la card
+              subtitle: Text('Estudiante Universitario'), // Subtitulos de la card
               trailing: Icon(Icons.arrow_forward_sharp),
             ),
           ),
