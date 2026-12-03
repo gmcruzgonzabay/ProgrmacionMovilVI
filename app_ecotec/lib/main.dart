@@ -1,5 +1,6 @@
-import 'package:app_ecotec/cards_screen.dart';
-import 'package:app_ecotec/home_screeen.dart';
+import 'package:app_ecotec/screens/cards_screen.dart';
+import 'package:app_ecotec/screens/drawer_screen.dart';
+import 'package:app_ecotec/screens/home_screeen.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -19,7 +20,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:CardsScreen(),
+      home:DrawerScreen(),
     );
   }
 }
