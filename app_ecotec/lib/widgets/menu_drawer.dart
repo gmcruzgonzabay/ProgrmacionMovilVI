@@ -12,13 +12,7 @@ class MenuDrawer extends StatelessWidget {
 
         padding: EdgeInsets.zero,
         children: [
-          DrawerHeader(
-            
-            decoration: BoxDecoration(color: Colors.blueAccent),
-            child: Text("Menu Principal", 
-          style: TextStyle(color: Colors.white,fontSize: 24),
-          )
-          ),
+          EncabezadoMenu(),
 
 
           ListTile(
@@ -33,7 +27,11 @@ class MenuDrawer extends StatelessWidget {
             title: Text("Perfil"),
             onTap: () {
               debugPrint("Presionó el boton Perfil");
-              Navigator.push(context, MaterialPageRoute(builder: (_)=>ProfileScreen()));
+              Navigator.push(context,
+               MaterialPageRoute(
+                builder: (_)=>ProfileScreen()
+                )
+                );
             },
           ),
           ListTile(
@@ -64,6 +62,26 @@ class MenuDrawer extends StatelessWidget {
       ),
     
       
+    );
+ 
+ 
+ 
+  }
+}
+
+class EncabezadoMenu extends StatelessWidget {
+  const new({
+    super.key,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return DrawerHeader(
+      
+      decoration: BoxDecoration(color: Colors.blueAccent),
+      child: Text("Menu Principal", 
+    style: TextStyle(color: Colors.white,fontSize: 24),
+    )
     );
   }
 }
