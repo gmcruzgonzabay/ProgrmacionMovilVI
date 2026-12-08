@@ -26,7 +26,7 @@ class MenuDrawer extends StatelessWidget {
             leading: Icon(Icons.person),
             title: Text("Perfil"),
             onTap: () {
-              debugPrint("Presionó el boton Perfil");
+              debugPrint("Presionó el boton Perfilx de prueba");
               Navigator.push(context,
                MaterialPageRoute(
                 builder: (_)=>ProfileScreen()
