@@ -17,5 +17,6 @@ class MealService {
 
     final meals=MealsResponse.fromJson(response.body).meals ?? [];
     debugPrint('Comidas recibidas:${meals.length}');
+    return meals;
   }
 }
