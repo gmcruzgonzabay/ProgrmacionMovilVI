@@ -15,7 +15,7 @@ class CategoryButtons extends StatelessWidget {
         children: [
 
           for( final categorias in provider.categories)
-          ElevatedButton(onPressed: ()=>context.read()<MealProvider>().loadMeals(categorias),
+          ElevatedButton(onPressed: ()=>context.read<MealProvider>().loadMeals(categorias),
            child: Text(categorias))
 
           

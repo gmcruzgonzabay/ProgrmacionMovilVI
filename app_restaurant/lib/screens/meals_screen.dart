@@ -11,7 +11,7 @@ class MealsScreen extends StatelessWidget {
 
     final provider= context.watch<MealProvider>();
     return Scaffold(
-      appBar: AppBar(title: Text('Recetas'),),
+      appBar: AppBar(title: Text('Recetas')),
       body: Column(
           children: [
             CategoryButtons(),

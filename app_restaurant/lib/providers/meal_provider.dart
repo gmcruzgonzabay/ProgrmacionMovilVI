@@ -6,8 +6,8 @@ class MealProvider extends ChangeNotifier {
   //El mensajero que va a la API
   final MealService _service = MealService();
   //Los textos de los botones, categorias
-  final List<String> categories = ['Seafood', 'chicken', 'Pasta', 'Dessert'];
-
+ // final List<String> categories = ['Seafood', 'chicken', 'Pasta', 'Dessert'];
+ final List<String> categories=['Seafood', 'chicken', 'Pasta', 'Dessert'];
   String _selectCategory = 'Seafood';
   List<Meal> _meals = [];
   bool _isLoading = false;
@@ -18,6 +18,7 @@ class MealProvider extends ChangeNotifier {
   List<Meal> get meals => _meals;
   bool get isLoading => _isLoading;
   String? get error => _error;
+  String get selectedCategory => _selectCategory;   
 
   //Metodo que va a detectar la categoria
 
