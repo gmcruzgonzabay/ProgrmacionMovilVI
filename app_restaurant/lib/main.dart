@@ -1,4 +1,5 @@
 import 'package:app_restaurant/providers/meal_provider.dart';
+import 'package:app_restaurant/routes/app_routes.dart';
 import 'package:app_restaurant/screens/meals_screen.dart';
 import 'package:app_restaurant/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
@@ -33,8 +34,9 @@ class MyApp extends StatelessWidget {
       theme: AppTheme.lightTheme,
 
       themeMode: ThemeMode.system,
+      initialRoute: AppRoutes.meals,
+      routes: AppRoutes.routes,
 
-      home: MealsScreen(),
     );
   }
 }
